@@ -22,3 +22,6 @@ Thumbs.db
 *.dll
 *.pdb
 *.mdb
+
+## Lib / decompiled
+Lib/
